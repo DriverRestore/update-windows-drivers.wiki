@@ -1,4 +1,4 @@
-## Welcome to the Driver Restore - Update Windows Drivers wiki!
+## Driver Restore wiki 
 
 ### Read latest Windows Knowledge base articles from driver restore blog.
 
