@@ -1,6 +1,4 @@
-## Driver Restore wiki 
-
-### Read latest Windows Knowledge base articles from driver restore blog.
+ ## Read latest Windows Knowledge base articles from driver restore blog.
 
 * [14 Quick Ways To Speed Up Windows & Optimize PC Performance](http://driverrestore.com/speed-up-windows-optimize-pc-performance/)
 * [How To Fix ‘USB Not Detected’ & Connectivity Issues In Windows 8?](http://driverrestore.com/fix-usb-device-not-detected-windows-8/)
